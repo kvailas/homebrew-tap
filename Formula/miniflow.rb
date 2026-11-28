@@ -1,23 +1,23 @@
 class Miniflow < Formula
   desc "Tiny, powerful workflow automation engine with a local web UI"
   homepage "https://github.com/kvailas/miniflow-releases"
-  version "0.3.1"
+  version "0.3.2"
 
   on_macos do
     on_arm do
-      url "https://github.com/kvailas/miniflow-releases/releases/download/v0.3.1/miniflow-v0.3.1-aarch64-apple-darwin.tar.gz"
-      sha256 "57e41eeec4683701cf31120299ab69effd95dad858ab169a87997fe21b6a1d67"
+      url "https://github.com/kvailas/miniflow-releases/releases/download/v0.3.2/miniflow-v0.3.2-aarch64-apple-darwin.tar.gz"
+      sha256 "1b3cb1546d6e0ffcaef68ce493277892ed441e88d623283503a6fe348243303e"
     end
     on_intel do
-      url "https://github.com/kvailas/miniflow-releases/releases/download/v0.3.1/miniflow-v0.3.1-x86_64-apple-darwin.tar.gz"
-      sha256 "b45d2b80f546b1031ba0606d5f4e9ca00061b9c4635db062a863df2ba858051d"
+      url "https://github.com/kvailas/miniflow-releases/releases/download/v0.3.2/miniflow-v0.3.2-x86_64-apple-darwin.tar.gz"
+      sha256 "ecefa578d9ce45aeaaca53f47589caeaa0aab85e13ed247465e6d6ab6289dc19"
     end
   end
 
   on_linux do
     on_intel do
-      url "https://github.com/kvailas/miniflow-releases/releases/download/v0.3.1/miniflow-v0.3.1-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "183a0c339d2cd2e1a046bb7c480d531637466ed4eafc2b3a0ac18dc0ec022221"
+      url "https://github.com/kvailas/miniflow-releases/releases/download/v0.3.2/miniflow-v0.3.2-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "ddfcec58880cb8764211008935bd8e3cbca3614f221c388e0b67a9014e72fbe9"
     end
   end
 
